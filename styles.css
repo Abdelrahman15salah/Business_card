@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  margin: 20px;
+  background-color: #28343f;
+}
+.business-card {
+  display: flex;
+  padding: 20px;
+  justify-content: space-around;
+  width: 400px;
+  margin: 300px auto;
+  background-color: #00a8e8;
+  border-bottom: 8px solid #007ea7;
+  border-radius: 10px;
+  box-shadow: 0 5px 8px rgba(0, 0, 0, 0.7);
+}
+.info {
+  text-align: center;
+  line-height: 40px;
+}
+
+.profile-image {
+  width: 150px;
+}
+.business-card:hover {
+  background-color: #007ea7;
+  transition: 0.5s ease-in-out;
+  cursor: pointer;
+  
+}
